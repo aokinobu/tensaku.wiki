@@ -4,26 +4,42 @@ Provide a service that allows easy proofreading of documents.  Guaranteed native
 
 ## Overall Flow
 
-A user would register with google.  
-Store the user's email.
+### Registration
 
-Confirm the first name received from google and also ask if that's what they want to be called.
+A user would register with [google].
+[Store] the user's [email].
 
-They would upload a file - send it to server.
+Confirm the [first name] received from google.
 
-The file gets uploaded, server will either process the file there, or it will upload it automatically to google drive.  Google Drive will be for the tensaku-specific gmail address.
+### Upload process:
 
-Proofreader could login to Tensaku  account on google drive, and access the new file.
+Two options to upload a file:
+* typical [file upload] to server: need some [storage]
+* [google drive link to file]
+* dropbox [Future Work]
 
-Once server processes the file, it needs to do checks:
+The file gets uploaded, server will [process the file] there.
 
-1. like count the number of words
+[process the file] includes:
+1. count the number of words
 2. copyright checks?
 3. ?
+4. upload to google drive.  [tensaku google account].  Proofreader could login to Tensaku account on google drive, and access the new file.
 
-Based on the number of words, calculate an estimate, and send a お見積書。 - also uploaded to gdrive?
+Based on the number of words, [calculate a pre-estimate] and
 
-before email is sent - email to proofreaders.
+[Store]:
+* [file location]
+* [words counted]
+* [client]'s ownership relationship to file.
+
+and [Notification] to proofreaders.
+
+[Store]:
+* Need to store notification methods.
+
+### Estimate
+, and send a 。 - also uploaded to gdrive?
 
 once ok, set status to estimate phase - and send estimate.
 
