@@ -1,6 +1,6 @@
 # Objectives of Tensaku Project
 
-Provide a service that allows easy proofreading of documents.  Guaranteed native English which will clearly convey the publications message.
+Provide a service that allows easy proofreading of documents.  Guaranteed native English which will clearly convey the publications message.  It should be a simple and smooth process that requires little maintenance and allows for easy access to both clients and proofreaders/translators.
 
 ## Overall Flow
 
