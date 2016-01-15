@@ -4,7 +4,10 @@ Provide a service that allows easy proofreading of documents.  Guaranteed native
 
 ## Overall Flow
 
-A user would register - get the email.
+A user would register with google.  
+Store the user's email.
+
+Confirm the first name received from google and also ask if that's what they want to be called.
 
 They would upload a file - send it to server.
 
