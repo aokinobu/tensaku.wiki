@@ -6,50 +6,69 @@ Provide a service that allows easy proofreading of documents.  Guaranteed native
 
 ### Registration
 
-A user would register with [google].
-[Store] the user's [email].
+A user would register with [[google]].
+[[Store]] the user's [[email]].
 
-Confirm the [first name] received from google.
+Confirm the [[first name]] received from google. _optional_
 
 ### Upload process:
 
 Two options to upload a file:
-* typical [file upload] to server: need some [storage]
-* [google drive link to file]
-* dropbox [Future Work]
+* typical [[file upload]] to server: need some [[storage]]
+* [[google drive link to file]]
+* dropbox [[Future Work]]
 
-The file gets uploaded, server will [process the file] there.
+The file gets uploaded, server will [[process the file]] there.
 
-[process the file] includes:
+[[process the file]] includes:
 1. count the number of words
 2. copyright checks?
 3. ?
-4. upload to google drive.  [tensaku google account].  Proofreader could login to Tensaku account on google drive, and access the new file.
+4. upload to google drive.  [[tensaku google account]].  Proofreader could login to Tensaku account on google drive, and access the new file.
 
-Based on the number of words, [calculate a pre-estimate] and
+Based on the number of words, [[calculate a pre-estimate]] and
+[[Notification]] to [[proofreaders]].
 
-[Store]:
-* [file location]
-* [words counted]
-* [client]'s ownership relationship to file.
+need [[Storage]] or Database of:
+* [[calculate a pre-estimate]] id
+* [[file location]]
+* [[words counted]]
+* [[client]]'s ownership to file (relationship)
+* [[Notification]] messages
+  * notification will have link with id specific to this [[calculate a pre-estimate]]
 
-and [Notification] to proofreaders.
+### [[calculate a pre-estimate]] phase
 
-[Store]:
-* Need to store notification methods.
+pre-estimate page will show:
 
-### Estimate
-, and send a 。 - also uploaded to gdrive?
+* [pre-estimate](calculate a pre-estimate) id
+* [[file location]]
+* [[words counted]]
+* [[client]]'s ownership to file (relationship)
+* [[client]]'s previous [estimates](calculate a pre-estimate)
+* [[client]]'s previous [sales](sale)
+* [[word price]]
+* [[extras]]
 
-once ok, set status to estimate phase - and send estimate.
+base estimate is a simple word x word price = amount.
+
+[[extras]] are simple reasons to add to the estimate.
+
+they would contain a public reason, internal reason, and flat cost.
+
+once confirmed upload to gdrive.  send [[Notification]] messages
+
+once ok,  status of [[]] estimate phase - and send estimate.
+
+### [[offer estimate]] phase 
 
 this invoice should be able to be seen from the site or link via email.
 
-Payment method.  Page to show document, invoice, estimate calculation.  - adjust?
+[[Payment method]].  Page to show document, invoice, estimate calculation.  - adjust?
 
 paypal.
 
-once paid, again contact proofreader.
+once [[Payment method]] is complete, again [[contact]] proofreader.
 
 proofreader checks - edited as copy of original in gdrive?
 
@@ -61,8 +80,6 @@ notify user of completion.
 
 user can say done or no
 
-if not, contact proofreader again.
+if not, [[contact]] [[proofreader]] again.
 
 loop until completion.
-
-
