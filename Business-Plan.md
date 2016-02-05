@@ -83,3 +83,7 @@ user can say done or no
 if not, [[contact]] [[proofreader]] again.
 
 loop until completion.
+
+Simple calculation page with just words.
+
+Time based method - speedy delivery.
