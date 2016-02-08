@@ -2,6 +2,11 @@
 
 Provide a service that allows easy proofreading of documents.  Guaranteed native English which will clearly convey the publications message.  It should be a simple and smooth process that requires little maintenance and allows for easy access to both clients and proofreaders/translators.
 
+
+## Competition
+
+[http://www.proof-reading-service.com/en/prices/](http://www.proof-reading-service.com/en/prices/)
+
 ## Overall Flow
 
 ### Registration
