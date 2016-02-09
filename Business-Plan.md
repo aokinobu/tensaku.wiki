@@ -89,6 +89,10 @@ if not, [[contact]] [[proofreader]] again.
 
 loop until completion.
 
-Simple calculation page with just words.
+Simple calculation page with just word count plus other options:
 
 Time based method - speedy delivery.
+
+Consultation - 5k per 30.
+
+upload calculator - works even for real uploads.
