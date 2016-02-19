@@ -1,3 +1,4 @@
 Welcome to the tensaku wiki!
 
-[[Business Plan]]
+[[Business Plan1]]
+[[Simple Plan]]
