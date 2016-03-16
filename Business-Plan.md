@@ -6,6 +6,7 @@ Provide a service that allows easy proofreading of documents.  Guaranteed native
 ## Competition
 
 [http://www.proof-reading-service.com/en/prices/](http://www.proof-reading-service.com/en/prices/)
+http://www.japanese.clearscience.net/
 
 ## Overall Flow
 
